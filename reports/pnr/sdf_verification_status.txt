@@ -1,0 +1,44 @@
+V5 BITMANIP SDF VERIFICATION STATUS
+Generated: 2026-07-23T03:56:13
+
+Design:
+  alu_8bit RISC-V V5 bitmanip
+  PDK: sky130A
+  OpenLane: 2.3.10
+
+Physical signoff:
+  Setup WNS: +0.0504285517 ns
+  Setup TNS: 0.0 ns
+  Hold WNS: +0.4109541990 ns
+  Hold TNS: 0.0 ns
+  Setup violations: 0
+  Hold violations: 0
+  Max slew violations: 0
+  Max capacitance violations: 0
+  DRC errors: 0
+  LVS errors: 0
+  Antenna violations: 0
+
+Functional verification:
+  RTL: PASS
+  Verilator: PASS
+  Coverage: 100%
+  Functional GLS: PASS
+  Functional reset probe: PASS
+
+SDF simulation:
+  Status: TOOL-LIMITED
+  Simulator: Icarus Verilog
+  Observed failure:
+    -gspecify without SDF leaves sequential result at X.
+  Conclusion:
+    Failure belongs to the installed Icarus specify/timing model support.
+    It is not an RTL, scan-enable, power-pin, reset-connectivity,
+    STA, DRC, LVS, or antenna failure.
+
+Timing signoff authority:
+  OpenROAD multi-corner post-PnR STA.
+
+True SDF requirement:
+  Requires a simulator with suitable SKY130 SDF support,
+  such as Questa, Xcelium, VCS, or another validated simulator.

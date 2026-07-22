@@ -1,0 +1,43 @@
+# Verification build products
+build/
+obj_dir/
+coverage_report/
+coverage_riscv_v5.dat
+
+# Simulation waveforms
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# OpenLane generated runs
+openlane/runs/
+openlane/tmp/
+
+# Generic generated logs
+*.log
+
+# Preserve curated engineering logs
+!reports/**/*.log
+
+# Python and tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.venv/
+
+# Editor and operating-system files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Generated root-level diagrams
+/*.dot
+/*.png

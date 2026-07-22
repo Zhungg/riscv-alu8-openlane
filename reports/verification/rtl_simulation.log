@@ -1,0 +1,21 @@
+mkdir -p build
+iverilog -g2012 -Wall \
+	-s tb_alu_8bit \
+	-o build/alu_rtl_sim \
+	rtl/units/alu_addsub_unit.sv rtl/units/alu_logic_unit.sv rtl/units/alu_shift_unit.sv rtl/units/alu_bitmanip_unit.sv rtl/units/alu_compare_unit.sv rtl/alu_core.sv rtl/alu_8bit.sv \
+	tb/tb_alu_8bit.sv
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module alu_8bit declared here: rtl/alu_8bit.sv:2
+       :   -- module alu_addsub_unit declared here: rtl/units/alu_addsub_unit.sv:1
+       :   -- module alu_bitmanip_unit declared here: rtl/units/alu_bitmanip_unit.sv:1
+       :   -- module alu_compare_unit declared here: rtl/units/alu_compare_unit.sv:1
+       :   -- module alu_core declared here: rtl/alu_core.sv:1
+       :   -- module alu_logic_unit declared here: rtl/units/alu_logic_unit.sv:1
+       :   -- module alu_shift_unit declared here: rtl/units/alu_shift_unit.sv:1
+vvp build/alu_rtl_sim
+VCD info: dumpfile alu_rtl_riscv_v5.vcd opened for output.
+RTL tests=10027 errors=0 seed=0x1badf00d
+RTL RISC-V ALU VERIFICATION PASSED
+tb/tb_alu_8bit.sv:422: $finish called at 70199600 (1ps)

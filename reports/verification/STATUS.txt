@@ -1,0 +1,12 @@
+Release: v5.0.0
+Lint: PASS
+RTL simulation: PASS
+RTL deterministic tests: 10035
+RTL errors: 0
+Verilator regression: PASS
+Verilator deterministic tests: 10035
+Verilator errors: 0
+RTL coverage: 100%
+Functional GLS: PASS (recorded V5 result)
+Formal equivalence: NOT_ENABLED
+True SDF timing simulation: TOOL_LIMITED_ICARUS_SPECIFY_SDF

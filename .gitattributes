@@ -1,0 +1,34 @@
+# Normalize text files
+* text=auto eol=lf
+
+# Source and configuration
+*.sv text eol=lf
+*.v text eol=lf
+*.vh text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.tcl text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.sdc text eol=lf
+*.sdf text eol=lf
+*.spef text eol=lf
+*.spice text eol=lf
+*.lib text eol=lf
+*.lef text eol=lf
+*.def text eol=lf
+Makefile text eol=lf
+LICENSE text eol=lf
+
+# Binary physical and documentation artifacts
+*.gds binary
+*.odb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+
+# Generated physical views are included intentionally
+release/** linguist-generated=true
