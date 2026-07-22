@@ -4,6 +4,25 @@ All notable changes to this project are documented in this file.
 
 The project follows semantic versioning for published releases.
 
+## [5.0.1] - 2026-07-23
+
+### Fixed
+
+- Regenerated `reports/signoff/source_files.sha256` from the 11 active RTL,
+  testbench and flow-input files in the clean public repository.
+- Removed stale checksum references to development backups, experimental CLA
+  variants, branch-comparison files and legacy SDF testbenches that are not
+  part of the published V5 ALU flow.
+- Updated hashes for the cleaned self-checking SystemVerilog and Verilator
+  testbenches.
+
+### Physical-design status
+
+- No RTL functionality changed.
+- No constraints or OpenLane configuration changed.
+- No GDSII, PPA, timing or physical-signoff results changed.
+- The authoritative signoff run remains `RUN_2026-07-22_20-04-38`.
+
 ## [Unreleased]
 
 No active functional changes.

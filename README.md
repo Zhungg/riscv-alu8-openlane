@@ -22,7 +22,7 @@ ALU control encoding, not a RISC-V instruction encoding.
 
 | Item | Value |
 |---|---|
-| Release | `v5.0.0` |
+| Release | `v5.0.1` |
 | Design | `alu_8bit` |
 | Signoff run | `RUN_2026-07-22_20-04-38` |
 | OpenLane | 2.3.10 |
